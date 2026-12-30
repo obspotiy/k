@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Banking stationery, passbooks, registers, promotional products and office branding supplies for banks and financial institutions.">
+<title>KB Enterprises | Banking Stationery & Branding Solutions</title>
+<style>
+:root{--navy:#102747;--blue:#1769aa;--sky:#eaf4fc;--gold:#f4b942;--ink:#172435;--muted:#65758a;--line:#e5ebf1;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+a{text-decoration:none;color:inherit}.container{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--navy);font-size:1.18rem}
+.brand-mark{width:42px;height:42px;border-radius:12px;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:900;letter-spacing:-1px}
+nav{display:flex;align-items:center;gap:26px;color:#43536a;font-size:.94rem}nav a:hover{color:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:9px;background:var(--blue);color:#fff;font-weight:700;border:0;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--navy);transform:translateY(-1px)}.btn-outline{background:#fff;color:var(--navy);border:1px solid #cbd8e5}.btn-outline:hover{color:#fff}
+.hero{background:linear-gradient(115deg,#102747 0%,#174d7c 62%,#207ab4 100%);color:#fff;padding:82px 0 76px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:45px}
+.eyebrow{display:inline-block;color:#ffe09a;background:#ffffff18;border:1px solid #ffffff35;padding:6px 12px;border-radius:30px;font-size:.82rem;font-weight:700;letter-spacing:.3px}
+h1{font-size:clamp(2.35rem,5vw,4.2rem);line-height:1.08;letter-spacing:-1.8px;margin:20px 0 18px;max-width:680px}
+.hero p{font-size:1.1rem;color:#d9e8f5;max-width:590px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero .btn{background:var(--gold);color:#18283a}.hero .btn-outline{background:transparent;color:#fff;border-color:#ffffff70}
+.hero-art{position:relative;min-height:360px;display:grid;place-items:center}
+.product-board{width:min(440px,100%);background:#fff;border-radius:24px;padding:24px;box-shadow:0 24px 70px #071b344d;transform:rotate(2deg);color:var(--navy)}
+.board-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:14px;font-weight:800}
+.mini-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:17px}
+.mini{background:#f2f7fb;border-radius:13px;padding:14px 8px;text-align:center;font-size:.77rem;font-weight:700;color:#344a61}
+.mini span{display:block;font-size:1.8rem;margin-bottom:5px}.stamp{position:absolute;right:-4px;bottom:18px;background:var(--gold);color:var(--navy);padding:12px 17px;border-radius:12px;font-weight:900;transform:rotate(-7deg);box-shadow:0 8px 25px #071b3440}
+.trust{padding:22px 0;background:#f7fafd;border-bottom:1px solid var(--line)}.trust-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#53667b;font-weight:700;font-size:.92rem}.trust span:before{content:"✓";color:#16845b;margin-right:8px}
+section{padding:76px 0}.section-head{text-align:center;max-width:690px;margin:0 auto 35px}.kicker{color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:1.3px;text-transform:uppercase}.section-head h2{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.15;margin:10px 0;color:var(--navy);letter-spacing:-.7px}.section-head p{color:var(--muted);margin:0}
+.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:0 0 28px}.filter{padding:9px 15px;border:1px solid var(--line);border-radius:30px;background:#fff;color:#526176;cursor:pointer;font-weight:650}.filter.active,.filter:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.product{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;transition:.2s;display:flex;flex-direction:column}
+.product:hover{transform:translateY(-4px);box-shadow:0 14px 35px #10274712;border-color:#c7d8e8}
+.product-visual{height:155px;background:linear-gradient(135deg,#edf5fc,#f8fafc);display:grid;place-items:center;font-size:3.6rem;position:relative}
+.product-visual small{position:absolute;top:12px;left:12px;font-size:.68rem;background:#fff;color:var(--blue);padding:5px 8px;border-radius:20px;font-weight:800}
+.product-info{padding:17px;display:flex;flex-direction:column;flex:1}.product-info h3{font-size:1rem;margin:0 0 6px;color:var(--navy)}.product-info p{font-size:.84rem;color:var(--muted);margin:0 0 15px;flex:1}.product-info button{width:100%;padding:10px;border-radius:8px;background:#eef5fb;color:var(--navy);border:0;font-weight:800;cursor:pointer}.product-info button:hover{background:var(--blue);color:#fff}
+.custom{background:var(--sky)}.custom-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.custom h2{font-size:2.4rem;line-height:1.15;color:var(--navy);margin:12px 0}.custom p{color:var(--muted)}.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:23px 0}.checks div{font-weight:700;color:#33485e}.checks div:before{content:"✓";color:#13845a;margin-right:9px}
+.custom-card{background:#fff;border:1px solid #dce8f2;border-radius:18px;padding:25px;box-shadow:0 14px 40px #1027470c}.custom-card h3{color:var(--navy);margin:0 0 17px}.sample-row{display:flex;align-items:center;gap:13px;padding:13px 0;border-bottom:1px solid var(--line)}.sample-row:last-child{border:0}.sample-icon{width:45px;height:45px;display:grid;place-items:center;background:#edf5fc;border-radius:11px;font-size:1.45rem}.sample-row strong{display:block;color:var(--navy)}.sample-row small{color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:23px;border:1px solid var(--line);border-radius:15px}.step-num{width:38px;height:38px;border-radius:11px;background:var(--sky);color:var(--blue);display:grid;place-items:center;font-weight:900}.step h3{margin:15px 0 5px;color:var(--navy)}.step p{color:var(--muted);font-size:.9rem;margin:0}
+.cta{background:var(--navy);color:#fff;padding:54px 0}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{font-size:2rem;margin:0 0 7px}.cta p{color:#c6d6e5;margin:0}.cta .btn{background:var(--gold);color:var(--navy);white-space:nowrap}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:38px}.contact-copy h2{font-size:2.3rem;color:var(--navy);line-height:1.15;margin:10px 0}.contact-copy p{color:var(--muted)}.contact-detail{margin-top:20px;color:#40546b}.contact-detail strong{color:var(--navy)}
+form{background:#f8fbfd;border:1px solid var(--line);border-radius:16px;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:.82rem;font-weight:750;color:#354b62}input,select,textarea{width:100%;padding:12px;border:1px solid #d7e1ea;border-radius:8px;background:#fff;font:inherit;color:var(--ink)}textarea{min-height:105px;resize:vertical}form button{grid-column:1/-1}
+footer{background:#0b1c31;color:#c5d2df;padding:28px 0}.footer-row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:.85rem}.footer-brand{font-weight:800;color:#fff}
+@media(max-width:900px){.products{grid-template-columns:repeat(2,1fr)}.hero-grid,.custom-grid,.contact-grid{grid-template-columns:1fr}.hero-art{min-height:300px}.hero{padding:60px 0}.cta-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:600px){.nav{height:66px}nav{display:none}.products{gap:12px}.product-visual{height:125px;font-size:2.8rem}.product-info{padding:12px}.product-info h3{font-size:.92rem}.product-info p{font-size:.78rem}.steps{grid-template-columns:1fr}.checks{grid-template-columns:1fr}section{padding:55px 0}form{grid-template-columns:1fr}.field{grid-column:1/-1}.hero-art{min-height:270px}.product-board{padding:17px}.mini{padding:10px 4px}.mini span{font-size:1.45rem}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+  <a class="brand" href="#home"><span class="brand-mark">BS</span><span>KB Enterprises</span></a>
+  <nav><a href="#products">Products</a><a href="#customization">Customization</a><a href="#process">How It Works</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="#contact">Get a Quote</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+  <div><span class="eyebrow">BANKING STATIONERY • CORPORATE SUPPLIES</span>
+    <h1>Everything your bank needs. All in one place.</h1>
+    <p>Your dependable partner for banking stationery, customised promotional products and branch branding essentials. Quality products, professional printing and reliable bulk supply.</p>
+    <div class="hero-actions"><a class="btn" href="#products">Explore Products</a><a class="btn btn-outline" href="#contact">Request a Catalogue</a></div>
+  </div>
+  <div class="hero-art"><div class="product-board"><div class="board-top"><span>Banking Essentials</span><span>✦</span></div><div class="mini-grid">
+    <div class="mini"><span>📘</span>Passbooks</div><div class="mini"><span>🗂️</span>Registers</div><div class="mini"><span>🖊️</span>Premium Pens</div>
+    <div class="mini"><span>🔑</span>Keychains</div><div class="mini"><span>📅</span>Calendars</div><div class="mini"><span>🪪</span>ID Lanyards</div>
+  </div></div><div class="stamp">BULK & CUSTOM ORDERS</div></div>
+</div></section>
+<div class="trust"><div class="container trust-row"><span>Bank-ready product range</span><span>Custom logo printing</span><span>Bulk order support</span><span>One-stop sourcing</span></div></div>
+<section id="products"><div class="container"><div class="section-head"><span class="kicker">Our product range</span><h2>Banking stationery & business essentials</h2><p>Browse popular products for branches, staff, customers, campaigns and day-to-day banking operations.</p></div>
+<div class="filters" id="filters"><button class="filter active" data-filter="all">All Products</button><button class="filter" data-filter="banking">Banking Stationery</button><button class="filter" data-filter="gifts">Promotional Gifts</button><button class="filter" data-filter="office">Office & Branding</button></div>
+<div class="products" id="productGrid">
+  <article class="product" data-category="banking"><div class="product-visual"><small>POPULAR</small>📘</div><div class="product-info"><h3>Bank Passbooks</h3><p>Custom-printed passbooks with bank branding and required specifications.</p><button onclick="selectProduct('Bank Passbooks')">Enquire Now</button></div></article>
+  <article class="product" data-category="gifts"><div class="product-visual">🔑</div><div class="product-info"><h3>Custom Keychains</h3><p>Branded keychains in a variety of styles for customers and campaigns.</p><button onclick="selectProduct('Custom Keychains')">Enquire Now</button></div></article>
+  <article class="product" data-category="gifts"><div class="product-visual">📱</div><div class="product-info"><h3>Steel Mobile Stands</h3><p>Useful desk accessories with optional logo engraving or printing.</p><button onclick="selectProduct('Steel Mobile Stands')">Enquire Now</button></div></article>
+  <article class="product" data-category="gifts"><div class="product-visual"><small>SEASONAL</small>📅</div><div class="product-info"><h3>Calendars</h3><p>Desk and wall calendars customised with your bank's identity.</p><button onclick="selectProduct('Calendars')">Enquire Now</button></div></article>
+  <article class="product" data-category="banking"><div class="product-visual">📚</div><div class="product-info"><h3>Bank Registers</h3><p>Registers and record books for branch administration and operations.</p><button onclick="selectProduct('Bank Registers')">Enquire Now</button></div></article>
+  <article class="product" data-category="gifts"><div class="product-visual">📔</div><div class="product-info"><h3>Diaries & Notebooks</h3><p>Professional diaries, planners and notebooks for staff and gifting.</p><button onclick="selectProduct('Diaries & Notebooks')">Enquire Now</button></div></article>
+  <article class="product" data-category="gifts"><div class="product-visual">🖊️</div><div class="product-info"><h3>Branded Pens</h3><p>Everyday and premium pens with custom logo printing.</p><button onclick="selectProduct('Branded Pens')">Enquire Now</button></div></article>
+  <article class="product" data-category="banking"><div class="product-visual">✉️</div><div class="product-info"><h3>Loan Covers & Folders</h3><p>Loan document covers, file folders and customer document kits.</p><button onclick="selectProduct('Loan Covers & Folders')">Enquire Now</button></div></article>
+  <article class="product" data-category="office"><div class="product-visual">🪪</div><div class="product-info"><h3>ID Card Lanyards</h3><p>Durable ID card strips and accessories for bank employees.</p><button onclick="selectProduct('ID Card Lanyards')">Enquire Now</button></div></article>
+  <article class="product" data-category="office"><div class="product-visual">🪧</div><div class="product-info"><h3>Notice Boards & Signage</h3><p>Branch notices, display boards, acrylic signs and wayfinding.</p><button onclick="selectProduct('Notice Boards & Signage')">Enquire Now</button></div></article>
+  <article class="product" data-category="office"><div class="product-visual">💡</div><div class="product-info"><h3>Digital LED Boards</h3><p>Digital display solutions for announcements and branch communication.</p><button onclick="selectProduct('Digital LED Boards')">Enquire Now</button></div></article>
+  <article class="product" data-category="office"><div class="product-visual">🏢</div><div class="product-info"><h3>Office Branding & Décor</h3><p>Branch branding, wall graphics, reception décor and display solutions.</p><button onclick="selectProduct('Office Branding & Décor')">Enquire Now</button></div></article>
+</div></div></section>
+<section class="custom" id="customization"><div class="container custom-grid"><div><span class="kicker">Made for your brand</span><h2>Put your bank's identity on every detail.</h2><p>From everyday stationery to customer giveaways and branch displays, we help bring a consistent, professional look to your banking environment.</p><div class="checks"><div>Logo printing</div><div>Bulk quantities</div><div>Custom colours</div><div>Product sourcing</div><div>Branch-wise supply</div><div>Design coordination</div></div><a class="btn" href="#contact">Discuss Your Requirements</a></div>
+<div class="custom-card"><h3>Popular customisation options</h3><div class="sample-row"><span class="sample-icon">✒️</span><div><strong>Logo & name printing</strong><small>On pens, diaries, folders and more</small></div></div><div class="sample-row"><span class="sample-icon">🎨</span><div><strong>Bank colour matching</strong><small>Consistent colours across product ranges</small></div></div><div class="sample-row"><span class="sample-icon">📦</span><div><strong>Bulk and branch orders</strong><small>Coordinated requirements for multiple locations</small></div></div><div class="sample-row"><span class="sample-icon">🖥️</span><div><strong>Branch display solutions</strong><small>Signage, notice boards and digital LED displays</small></div></div></div>
+</div></section>
+<section id="process"><div class="container"><div class="section-head"><span class="kicker">Simple process</span><h2>From requirement to delivery</h2><p>A straightforward process to help your team source the right products.</p></div><div class="steps">
+<div class="step"><div class="step-num">01</div><h3>Share your requirement</h3><p>Tell us the product, quantity, specifications and delivery location.</p></div>
+<div class="step"><div class="step-num">02</div><h3>Review the proposal</h3><p>We discuss options, branding, samples and a suitable quotation.</p></div>
+<div class="step"><div class="step-num">03</div><h3>Confirm your order</h3><p>Once approved, we coordinate production and delivery updates.</p></div>
+</div></div></section>
+<div class="cta"><div class="container cta-inner"><div><h2>Have a banking supply requirement?</h2><p>Let's discuss your next branch, stationery or promotional order.</p></div><a class="btn" href="#contact">Talk to Our Team →</a></div></div>
+<section id="contact"><div class="container contact-grid"><div class="contact-copy"><span class="kicker">Get in touch</span><h2>Request a quote or product catalogue.</h2><p>Share a few details about your requirement. Our team can follow up to discuss product options, customisation and bulk pricing.</p><div class="contact-detail"><strong>Business:</strong> KB Enterprises</div><div class="contact-detail"><strong>Phone / WhatsApp:</strong> <a href="https://wa.me/919140384419" target="_blank" rel="noopener">+91 9140384419</a></div><div class="contact-detail"><strong>Email:</strong> YOUR_EMAIL_HERE</div><div class="contact-detail"><strong>Serving:</strong> Banks, branches and financial institutions</div></div>
+<form id="enquiryForm">
+<div class="field"><label for="name">Your name *</label><input id="name" required placeholder="Enter your name"></div>
+<div class="field"><label for="company">Bank / Company</label><input id="company" placeholder="Organisation name"></div>
+<div class="field"><label for="phone">Phone number *</label><input id="phone" required type="tel" placeholder="+91"></div>
+<div class="field"><label for="email">Email</label><input id="email" type="email" placeholder="name@company.com"></div>
+<div class="field full"><label for="product">Product of interest</label><select id="product"><option value="">Select a product</option><option>Bank Passbooks</option><option>Custom Keychains</option><option>Steel Mobile Stands</option><option>Calendars</option><option>Bank Registers</option><option>Diaries & Notebooks</option><option>Branded Pens</option><option>Loan Covers & Folders</option><option>ID Card Lanyards</option><option>Notice Boards & Signage</option><option>Digital LED Boards</option><option>Office Branding & Décor</option><option>Multiple products / Other</option></select></div>
+<div class="field full"><label for="message">Requirement details</label><textarea id="message" placeholder="Please mention quantity, specifications and delivery location..."></textarea></div>
+<button class="btn" type="submit">Send Enquiry via WhatsApp</button>
+<p class="field full" style="font-size:.76rem;color:#738195;margin:0">Your enquiry will open in WhatsApp with the details filled in. You can review and send it.</p>
+</form></div></section>
+</main>
+<footer><div class="container footer-row"><span class="footer-brand">KB Enterprises — Banking Stationery & Branding</span><span>© <span id="year"></span> All rights reserved.</span><span>Quality • Service • Reliability</span></div></footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+document.querySelectorAll('.filter').forEach(button => button.addEventListener('click', () => {
+  document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
+  button.classList.add('active');
+  const category = button.dataset.filter;
+  document.querySelectorAll('.product').forEach(card => card.style.display = category === 'all' || card.dataset.category === category ? 'flex' : 'none');
+}));
+function selectProduct(name) {
+  document.getElementById('product').value = name;
+  document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+}
+document.getElementById('enquiryForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const fields = ['name','company','phone','email','product','message'];
+  const labels = ['Name','Bank / Company','Phone','Email','Product','Requirement'];
+  const body = 'Hello KB Enterprises, I would like to enquire about banking stationery.\\n\\n' +
+    fields.map((id,i) => labels[i] + ': ' + document.getElementById(id).value).join('\\n');
+  window.open('https://wa.me/919140384419?text=' + encodeURIComponent(body), '_blank', 'noopener');
+});
+</script>
+</body></html>
